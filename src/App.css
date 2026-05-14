@@ -1,0 +1,17 @@
+.App {
+  text-align: center;
+}
+
+.service-cards, .mechanic-profiles, .booking-calendar, .pricing-summary, .vehicle-details-form, .appointment-history {
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.card, .profile {
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
