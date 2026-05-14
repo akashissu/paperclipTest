@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.content-container {
+  display: flex;
+  flex: 1;
+}
+
+.header {
+  background-color: #6200ea;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+.header input {
+  margin-top: 10px;
+  padding: 5px;
+  width: 80%;
+}
+
+.sidebar {
+  width: 200px;
+  background-color: #fff;
+  padding: 10px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.footer {
+  background-color: #6200ea;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+.featured-titles, .author-cards, .borrowing-history {
+  margin-bottom: 20px;
+}
+
+.titles, .cards {
+  display: flex;
+  gap: 10px;
+}
+
+.title, .card {
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
